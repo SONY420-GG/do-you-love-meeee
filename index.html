@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Message Video</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1 class="title">A Special Message For You 💖</h1>
+
+    <!-- ปุ่มข้อความ -->
+    <button id="loveBtn" class="love-btn">
+      Tap here for your love message 💌
+    </button>
+
+    <!-- วิดีโอ (ซ่อนอยู่ก่อน) -->
+    <div id="videoWrap" class="video-wrap hidden">
+      <video id="player" playsinline controls preload="auto">
+        <source src="te.mp4" type="video/mp4">
+      </video>
+
+      <div id="overlay" class="message-overlay"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

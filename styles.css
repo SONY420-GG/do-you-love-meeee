@@ -1,0 +1,69 @@
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#0f1724;
+  font-family:Arial;
+  color:white;
+}
+
+.container{
+  width:90%;
+  max-width:600px;
+  padding:20px;
+  background:#142033;
+  border-radius:14px;
+  box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.title{
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.love-btn{
+  width:100%;
+  padding:14px;
+  font-size:1.1rem;
+  border-radius:14px;
+  border:none;
+  background:#ff6b9c;
+  color:#300015;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.video-wrap{
+  margin-top:20px;
+  border-radius:14px;
+  overflow:hidden;
+  position:relative;
+}
+
+.hidden{
+  display:none;
+}
+
+video{
+  width:100%;
+  display:block;
+}
+
+.message-overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  right:0;
+  bottom:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:1.6rem;
+  background:rgba(0,0,0,0.4);
+  text-align:center;
+  padding:20px;
+  font-weight:bold;
+color:white;
+}
